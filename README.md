@@ -9,7 +9,6 @@
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2f7d5b.svg">
   <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-1f5aa6.svg">
-  <img alt="Datasets: MentalBench, LingxiDiag, E-DAIC" src="https://img.shields.io/badge/datasets-MentalBench%20%7C%20LingxiDiag%20%7C%20E--DAIC-c45b18.svg">
 </p>
 
 <p align="center">
@@ -17,7 +16,6 @@
   <a href="#main-findings">Findings</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#reproducing-the-paper">Reproduce</a> ·
-  <a href="#from-results-to-tables-and-figures">Tables and figures</a> ·
   <a href="#citation">Citation</a>
 </p>
 
@@ -261,34 +259,6 @@ bash scripts/evaluate.sh clinician <returned file of rater 1> <returned file of 
 The annotation page shown to the psychiatrists and their returned files are not part of this repository.
 
 </details>
-
-## From results to tables and figures
-
-```bash
-bash scripts/evaluate.sh mentalbench     # also: lingxidiag, edaic, named, hosted
-bash scripts/evaluate.sh tables
-bash scripts/evaluate.sh figures
-bash scripts/evaluate.sh text
-```
-
-| In the paper | Written by | From |
-|---|---|---|
-| Table I (edits) | `paper_make_tables.py` | `paper_manipulation_checks.py`, `paper_table_influence.py`, `paper_affect_dose.py` |
-| Table II (ten readers) | `paper_tables_final.py` | `paper_table_influence.py` |
-| Table III (MentalBench, LingxiDiag) | `paper_tables_final.py` | `paper_table_influence.py`, `named_eval_final.py`, `lingxi_eval_baselines.py`, `eba_final_eval_lx.py` |
-| Table IV (E-DAIC) | `paper_tables_final.py` | `eba_final_eval_ed.py` |
-| Table V (hosted reader) | `paper_make_tables.py` | `api_eval.py` |
-| Table VI (clinician evaluation) | `paper_tables_final.py` | `clinician_annotation_score.py` |
-| Fig. 1(b) | `paper_fig1_ring.py` | `paper_raw_shifts.py`, `paper_markers_mean.py`, `paper_table_influence.py` |
-| EBA against the single prompt | `paper_fig_diff.py` | `eba_final_eval_{mb,lx,ed}.py` |
-| Emotional expression | `paper_fig_emotion.py` | score files |
-| What passes the bottleneck | `paper_fig_bottleneck.py` | `eba_passes_bottleneck.py` |
-| Component ablation | `paper_fig3_ablation.py` | `paper_table_influence.py` |
-| Rewriter comparison | `paper_fig4_rewriter.py` | `paper_table_influence.py` |
-| Statistics quoted in the text | `paper_text_stats.py`, `paper_common_cases.py` | aggregate JSON |
-
-All estimators are in the evaluation scripts: influence `I = sqrt(max(0, MS(T) - MS(P)))` of the log-odds shift of the correct
-answer, the placebo-subtracted flip rate, and 95% percentile bootstrap intervals over cases (1,000 resamples).
 
 ## Names used in the code
 
