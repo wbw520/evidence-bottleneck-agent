@@ -1,0 +1,17 @@
+{
+ "source": "PHQ-8 (Kroenke et al. 2009): the eight items over the last two weeks; screen positive = total >= 10. For E-DAIC the criterion check covers the eight symptom items and the two-week frame for the candidate 'screens positive'; the candidate 'screens negative' has the complementary criterion (fewer than about four items present more than half the days).",
+ "disorders": {
+  "PHQ_POS": {"name": "screens positive for depression (PHQ-8 >= 10)", "criteria": [
+   {"id": "phq.interest", "kind": "symptom", "text": "little interest or pleasure in doing things"},
+   {"id": "phq.depressed", "kind": "symptom", "text": "feeling down, depressed or hopeless"},
+   {"id": "phq.sleep", "kind": "symptom", "text": "trouble falling or staying asleep, or sleeping too much"},
+   {"id": "phq.tired", "kind": "symptom", "text": "feeling tired or having little energy"},
+   {"id": "phq.appetite", "kind": "symptom", "text": "poor appetite or overeating"},
+   {"id": "phq.failure", "kind": "symptom", "text": "feeling bad about oneself, a failure, or having let oneself or the family down"},
+   {"id": "phq.concentration", "kind": "symptom", "text": "trouble concentrating on things"},
+   {"id": "phq.motor", "kind": "symptom", "text": "moving or speaking slowly, or being fidgety or restless"},
+   {"id": "phq.two_weeks", "kind": "duration", "text": "the problems have been present over the last two weeks (more than half the days)"}]},
+  "PHQ_NEG": {"name": "screens negative for depression (PHQ-8 < 10)", "criteria": [
+   {"id": "phqneg.below_threshold", "kind": "exclusion", "text": "fewer than about four of the eight PHQ-8 symptoms are present more than half the days over the last two weeks"}]}
+ }
+}

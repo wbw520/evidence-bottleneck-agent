@@ -1,0 +1,206 @@
+{
+ "source": "ICD-10 Classification of Mental and Behavioural Disorders, Clinical Descriptions and Diagnostic Guidelines (WHO 1992; Chinese edition); core guideline elements per category",
+ "categories": {
+  "F32": {
+   "name": "抑郁发作",
+   "criteria": [
+    {
+     "id": "f32.low_mood",
+     "kind": "symptom",
+     "text": "心境低落（情绪低、高兴不起来）"
+    },
+    {
+     "id": "f32.anhedonia",
+     "kind": "symptom",
+     "text": "兴趣和愉快感丧失"
+    },
+    {
+     "id": "f32.energy",
+     "kind": "symptom",
+     "text": "精力减退或易疲劳"
+    },
+    {
+     "id": "f32.duration_2wk",
+     "kind": "duration",
+     "text": "上述症状持续至少两周"
+    }
+   ]
+  },
+  "F41": {
+   "name": "焦虑障碍",
+   "criteria": [
+    {
+     "id": "f41.worry",
+     "kind": "symptom",
+     "text": "过分担忧、紧张不安（或惊恐发作）"
+    },
+    {
+     "id": "f41.autonomic",
+     "kind": "symptom",
+     "text": "自主神经症状（心慌、出汗、发抖、胸闷、头晕）"
+    },
+    {
+     "id": "f41.tension",
+     "kind": "symptom",
+     "text": "运动性紧张（坐立不安、肌肉紧张、无法放松）"
+    },
+    {
+     "id": "f41.duration",
+     "kind": "duration",
+     "text": "焦虑持续数周以上（广泛性焦虑通常数月）"
+    }
+   ]
+  },
+  "F39": {
+   "name": "心境障碍",
+   "criteria": [
+    {
+     "id": "f39.mood",
+     "kind": "symptom",
+     "text": "明显的心境改变（低落或高涨、易激惹）"
+    },
+    {
+     "id": "f39.course",
+     "kind": "course",
+     "text": "心境改变有一段持续的病程"
+    }
+   ]
+  },
+  "F31": {
+   "name": "双相情感障碍",
+   "criteria": [
+    {
+     "id": "f31.elevated",
+     "kind": "symptom",
+     "text": "曾有心境高涨、精力增加、活动增多的时期（躁狂或轻躁狂）"
+    },
+    {
+     "id": "f31.depressive",
+     "kind": "symptom",
+     "text": "有抑郁发作"
+    },
+    {
+     "id": "f31.episodes",
+     "kind": "course",
+     "text": "至少两次发作，情绪高涨与低落交替"
+    }
+   ]
+  },
+  "F51": {
+   "name": "睡眠障碍",
+   "criteria": [
+    {
+     "id": "f51.insomnia",
+     "kind": "symptom",
+     "text": "入睡困难、易醒或早醒"
+    },
+    {
+     "id": "f51.frequency",
+     "kind": "duration",
+     "text": "每周至少三次，持续至少一个月"
+    },
+    {
+     "id": "f51.distress",
+     "kind": "impairment",
+     "text": "睡眠问题引起苦恼或影响日间功能"
+    }
+   ]
+  },
+  "F42": {
+   "name": "强迫障碍",
+   "criteria": [
+    {
+     "id": "f42.obsessions",
+     "kind": "symptom",
+     "text": "反复出现的强迫思维（自知不合理、试图抵抗）"
+    },
+    {
+     "id": "f42.compulsions",
+     "kind": "symptom",
+     "text": "反复的强迫动作（检查、清洗、计数等）"
+    },
+    {
+     "id": "f42.duration_2wk",
+     "kind": "duration",
+     "text": "大多数日子存在，至少两周"
+    }
+   ]
+  },
+  "F43": {
+   "name": "应激相关障碍",
+   "criteria": [
+    {
+     "id": "f43.stressor",
+     "kind": "onset",
+     "text": "明确的应激性生活事件或重大生活改变"
+    },
+    {
+     "id": "f43.onset",
+     "kind": "onset",
+     "text": "症状在事件后不久（通常一个月内）出现"
+    },
+    {
+     "id": "f43.symptoms",
+     "kind": "symptom",
+     "text": "情绪或行为反应（烦恼、焦虑、抑郁、难以应对）"
+    }
+   ]
+  },
+  "F45": {
+   "name": "躯体形式障碍",
+   "criteria": [
+    {
+     "id": "f45.somatic",
+     "kind": "symptom",
+     "text": "反复出现多种躯体症状"
+    },
+    {
+     "id": "f45.no_cause",
+     "kind": "exclusion",
+     "text": "反复检查未发现相应的躯体疾病"
+    },
+    {
+     "id": "f45.duration",
+     "kind": "duration",
+     "text": "持续较长时间（通常两年以上）"
+    }
+   ]
+  },
+  "F20": {
+   "name": "精神分裂症",
+   "criteria": [
+    {
+     "id": "f20.psychosis",
+     "kind": "symptom",
+     "text": "妄想或幻觉（如被害、被控制、听到声音）"
+    },
+    {
+     "id": "f20.disorganised",
+     "kind": "symptom",
+     "text": "思维紊乱或行为异常、阴性症状"
+    },
+    {
+     "id": "f20.duration_1mo",
+     "kind": "duration",
+     "text": "症状持续一个月以上"
+    }
+   ]
+  },
+  "F98": {
+   "name": "儿童青少年行为与情绪障碍",
+   "criteria": [
+    {
+     "id": "f98.childhood_onset",
+     "kind": "onset",
+     "text": "通常起病于童年或青少年期"
+    },
+    {
+     "id": "f98.behaviour",
+     "kind": "symptom",
+     "text": "行为或情绪问题（注意力、多动、抽动、情绪等）"
+    }
+   ]
+  }
+ },
+ "note": "F41.2 is not listed separately: the benchmark's 12-class label set keeps mixed anxiety-depression inside F41"
+}

@@ -1,0 +1,16 @@
+{
+ "source": "703 original LingxiDiag development dialogues (drawn from the training split)",
+ "lang": "zh",
+ "component_mean": [
+  0.4426433660731131,
+  0.37499576637945403,
+  0.009454441032457243
+ ],
+ "component_sd": [
+  0.07589115013360867,
+  0.10714121696905136,
+  0.005815836484600861
+ ],
+ "sd_z_originals": 0.5736781242097767,
+ "sd_z2_originals": 0.8289297701870957
+}

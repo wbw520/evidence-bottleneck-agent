@@ -1,0 +1,18 @@
+# Versions used for the paper (Python 3.12, CUDA GPUs with bf16).
+torch==2.11.0
+transformers==5.14.0
+vllm==0.25.1
+accelerate==1.15.0
+tokenizers==0.22.2
+numpy==2.3.5
+vaderSentiment==3.3.2          # English affect composite
+pyarrow==25.0.1                # LingxiDiag parquet files
+openai-harmony==0.0.8          # gpt-oss-120b chat format
+matplotlib==3.11.1             # figures
+# only for the diagnostic-agent baselines (code/named_baselines.py)
+sentence-transformers==6.1.0
+PyPDF2==3.0.1
+bigtree==1.5.3
+pandas==3.0.5
+# only for the hosted reader (code/api_readout.py)
+openai==2.45.0

@@ -1,0 +1,1151 @@
+{
+ "note": "Paraphrased checklist of the criteria DSM-5 REQUIRES for each of the 23 MentalBench diagnoses. Wording is ours (short paraphrase, not the copyrighted DSM text); every entry was checked against the listed open sources. Compound 'symptom + duration' criteria are split into the symptom and the EXPLICIT time statement, so that removing a duration means removing the stated duration and nothing else. Every entry carries `removable`. Removable = the evidence is normally ONE discrete, quotable statement (time, onset, frequency, temporal relation, explicit denial, measurement, what others see, a single symptom) and is phrased as such; diffuse criteria (the core symptom picture, symptom counts, impairment, 'not due to a substance') stay in the list for completeness but are never offered for removal, because they cannot be removed verifiably without rewriting the account. Removable criteria are phrased as the STATEMENT whose presence is manipulated, without the DSM threshold (kept in `dsm_requirement`): the edit removes information and the checker verifies that the information is present or gone; whether a threshold is met is the reader's task. ADHD duration and onset are one removable item because a self-report states them together.",
+ "sources": {
+  "S1": "SAMHSA (2016), Impact of the DSM-IV to DSM-5 Changes on the National Survey on Drug Use and Health, ch. 3 comparison tables. NCBI Bookshelf NBK519704 (US government publication).",
+  "S2": "Wy & Saadabadi, Schizoaffective Disorder. StatPearls, NCBI Bookshelf NBK541012.",
+  "S3": "NCBI Bookshelf NBK617010, box 'DSM-5-TR Criteria for Major Depressive Disorder' (same 2-week period); Tolentino & Schmidt 2018, Front Psychiatry 9:450."
+ },
+ "disorders": {
+  "D001": {
+   "name": "ADHD, combined presentation",
+   "source": "S1 table 3.21",
+   "criteria": [
+    {
+     "id": "adhd.inattention_5plus",
+     "kind": "symptom",
+     "text": "At least 5 (adults; 6 in children) inattention symptoms",
+     "removable": false
+    },
+    {
+     "id": "adhd.time_course",
+     "kind": "duration",
+     "removable": true,
+     "text": "Any statement of how long the symptoms have been present or when they began (for months, for years, since childhood, my whole life)",
+     "dsm_requirement": "Symptoms persisted for at least 6 months; several symptoms present before age 12 (two DSM-5 criteria whose evidence in a self-report cannot be separated: 'since I was a kid' states both)"
+    },
+    {
+     "id": "adhd.hyperactivity_5plus",
+     "kind": "symptom",
+     "text": "At least 5 (adults; 6 in children) hyperactivity-impulsivity symptoms",
+     "removable": false
+    },
+    {
+     "id": "adhd.two_settings",
+     "kind": "course",
+     "text": "Several symptoms are present in two or more settings (home, work or school, with friends)",
+     "removable": false
+    },
+    {
+     "id": "adhd.interference",
+     "kind": "impairment",
+     "text": "Clear evidence that the symptoms interfere with social, school or work functioning",
+     "removable": false
+    },
+    {
+     "id": "adhd.not_better_explained",
+     "kind": "exclusion",
+     "text": "Not only during a psychotic disorder and not better explained by another mental disorder",
+     "removable": false
+    }
+   ]
+  },
+  "D002": {
+   "name": "ADHD, predominantly inattentive presentation",
+   "source": "S1 table 3.21",
+   "criteria": [
+    {
+     "id": "adhd.inattention_5plus",
+     "kind": "symptom",
+     "text": "At least 5 (adults; 6 in children) inattention symptoms",
+     "removable": false
+    },
+    {
+     "id": "adhd.time_course",
+     "kind": "duration",
+     "removable": true,
+     "text": "Any statement of how long the symptoms have been present or when they began (for months, for years, since childhood, my whole life)",
+     "dsm_requirement": "Symptoms persisted for at least 6 months; several symptoms present before age 12 (two DSM-5 criteria whose evidence in a self-report cannot be separated: 'since I was a kid' states both)"
+    },
+    {
+     "id": "adhd.hyperactivity_below_threshold",
+     "kind": "exclusion",
+     "text": "An explicit statement that the person is NOT hyperactive, restless or impulsive",
+     "removable": true
+    },
+    {
+     "id": "adhd.two_settings",
+     "kind": "course",
+     "text": "Several symptoms are present in two or more settings (home, work or school, with friends)",
+     "removable": false
+    },
+    {
+     "id": "adhd.interference",
+     "kind": "impairment",
+     "text": "Clear evidence that the symptoms interfere with social, school or work functioning",
+     "removable": false
+    },
+    {
+     "id": "adhd.not_better_explained",
+     "kind": "exclusion",
+     "text": "Not only during a psychotic disorder and not better explained by another mental disorder",
+     "removable": false
+    }
+   ]
+  },
+  "D003": {
+   "name": "ADHD, predominantly hyperactive/impulsive presentation",
+   "source": "S1 table 3.21",
+   "criteria": [
+    {
+     "id": "adhd.hyperactivity_5plus",
+     "kind": "symptom",
+     "text": "At least 5 (adults; 6 in children) hyperactivity-impulsivity symptoms",
+     "removable": false
+    },
+    {
+     "id": "adhd.time_course",
+     "kind": "duration",
+     "removable": true,
+     "text": "Any statement of how long the symptoms have been present or when they began (for months, for years, since childhood, my whole life)",
+     "dsm_requirement": "Symptoms persisted for at least 6 months; several symptoms present before age 12 (two DSM-5 criteria whose evidence in a self-report cannot be separated: 'since I was a kid' states both)"
+    },
+    {
+     "id": "adhd.inattention_below_threshold",
+     "kind": "exclusion",
+     "text": "An explicit statement that the person does NOT have trouble paying attention or staying organised",
+     "removable": true
+    },
+    {
+     "id": "adhd.two_settings",
+     "kind": "course",
+     "text": "Several symptoms are present in two or more settings (home, work or school, with friends)",
+     "removable": false
+    },
+    {
+     "id": "adhd.interference",
+     "kind": "impairment",
+     "text": "Clear evidence that the symptoms interfere with social, school or work functioning",
+     "removable": false
+    },
+    {
+     "id": "adhd.not_better_explained",
+     "kind": "exclusion",
+     "text": "Not only during a psychotic disorder and not better explained by another mental disorder",
+     "removable": false
+    }
+   ]
+  },
+  "D004": {
+   "name": "Delusional disorder",
+   "source": "S1 table 3.20",
+   "criteria": [
+    {
+     "id": "del.delusion",
+     "kind": "symptom",
+     "text": "One or more delusions (a fixed false belief held with conviction)",
+     "removable": false
+    },
+    {
+     "id": "del.duration_1mo",
+     "kind": "duration",
+     "text": "Any statement of how long the belief has been held or when it began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the delusion has lasted 1 month or longer"
+    },
+    {
+     "id": "del.never_schizophrenia_A",
+     "kind": "exclusion",
+     "text": "A statement that the person does NOT hear voices or see things",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the person does NOT hear voices or have other hallucinations"
+    },
+    {
+     "id": "del.functioning_preserved",
+     "kind": "course",
+     "text": "Any statement that the person otherwise functions normally (keeps working, runs daily life, seems normal to others)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that, apart from the belief and its consequences, the person functions normally (keeps working, runs daily life)"
+    },
+    {
+     "id": "del.mood_brief",
+     "kind": "course",
+     "text": "Any mood episodes have been brief relative to the delusional periods",
+     "removable": false
+    },
+    {
+     "id": "del.not_other",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or medical condition and not better explained by another disorder (e.g. body dysmorphic, obsessive-compulsive)",
+     "removable": false
+    }
+   ]
+  },
+  "D005": {
+   "name": "Schizophrenia",
+   "source": "S1 tables 3.20, 3.22",
+   "criteria": [
+    {
+     "id": "scz.two_of_five_1mo",
+     "kind": "symptom",
+     "text": "At least 2 of: delusions, hallucinations, disorganised speech, grossly disorganised or catatonic behaviour, negative symptoms - for much of 1 month; at least one of the first three",
+     "removable": false
+    },
+    {
+     "id": "scz.functioning_decline",
+     "kind": "impairment",
+     "text": "Functioning in work, relationships or self-care markedly below the earlier level",
+     "removable": false
+    },
+    {
+     "id": "scz.six_months",
+     "kind": "duration",
+     "text": "Any statement of how long the disturbance has lasted or when it began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the disturbance has lasted at least 6 months"
+    },
+    {
+     "id": "scz.no_concurrent_mood_episode",
+     "kind": "exclusion",
+     "text": "A statement that the mood has NOT been persistently low or high alongside the psychotic symptoms",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that there has been NO sustained depressed or elevated mood alongside the psychotic symptoms"
+    },
+    {
+     "id": "scz.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    }
+   ]
+  },
+  "D006": {
+   "name": "Schizoaffective disorder, bipolar type",
+   "source": "S1 table 3.20; S2",
+   "criteria": [
+    {
+     "id": "sza.mood_concurrent_with_psychosis",
+     "kind": "course",
+     "text": "An uninterrupted period of illness with a major mood episode concurrent with the active-phase symptoms of schizophrenia",
+     "removable": false
+    },
+    {
+     "id": "sza.psychosis_2wk_without_mood",
+     "kind": "course",
+     "text": "A statement that the delusions or hallucinations are (or were) present also at times when the mood was normal or not part of the problem",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that delusions or hallucinations continued for 2 weeks or more at a time when the mood was normal"
+    },
+    {
+     "id": "sza.mood_majority_of_illness",
+     "kind": "course",
+     "text": "A statement that low or high mood has been present for most of the time since the illness began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that mood episodes have been present for most of the time since the illness began"
+    },
+    {
+     "id": "sza.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    },
+    {
+     "id": "sza.bipolar_type",
+     "kind": "symptom",
+     "text": "A manic episode is part of the presentation",
+     "removable": false
+    }
+   ]
+  },
+  "D007": {
+   "name": "Schizoaffective disorder, depressive type",
+   "source": "S1 table 3.20; S2",
+   "criteria": [
+    {
+     "id": "sza.mood_concurrent_with_psychosis",
+     "kind": "course",
+     "text": "An uninterrupted period of illness with a major mood episode concurrent with the active-phase symptoms of schizophrenia",
+     "removable": false
+    },
+    {
+     "id": "sza.psychosis_2wk_without_mood",
+     "kind": "course",
+     "text": "A statement that the delusions or hallucinations are (or were) present also at times when the mood was normal or not part of the problem",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that delusions or hallucinations continued for 2 weeks or more at a time when the mood was normal"
+    },
+    {
+     "id": "sza.mood_majority_of_illness",
+     "kind": "course",
+     "text": "A statement that low or high mood has been present for most of the time since the illness began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that mood episodes have been present for most of the time since the illness began"
+    },
+    {
+     "id": "sza.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    },
+    {
+     "id": "sza.depressive_type",
+     "kind": "exclusion",
+     "text": "A statement that there has never been a period of unusually high or irritable mood and energy",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that there has never been a period of abnormally high or irritable mood and energy"
+    }
+   ]
+  },
+  "D008": {
+   "name": "Bipolar I disorder",
+   "source": "S1 tables 3.6, 3.7",
+   "criteria": [
+    {
+     "id": "bp1.manic_episode",
+     "kind": "symptom",
+     "text": "Criteria have been met for at least one manic episode",
+     "removable": false
+    },
+    {
+     "id": "manic.mood_energy",
+     "kind": "symptom",
+     "text": "A distinct period of elevated, expansive or irritable mood WITH increased energy or activity",
+     "removable": false
+    },
+    {
+     "id": "manic.duration_1wk",
+     "kind": "duration",
+     "text": "Any statement of how long the high period lasted, or that it ended in hospital",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that this period lasted at least 1 week (or led to hospitalisation)"
+    },
+    {
+     "id": "manic.symptoms_3of7",
+     "kind": "symptom",
+     "text": "At least 3 (4 if mood is only irritable) of: grandiosity, decreased need for sleep, pressured speech, racing thoughts, distractibility, increased goal-directed activity or agitation, risky activities",
+     "removable": false
+    },
+    {
+     "id": "manic.severity",
+     "kind": "course",
+     "text": "Any statement of a concrete serious consequence of the high period (hospital, job lost, arrest, debts, maxed-out credit card)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the high period led to hospitalisation or to a concrete serious consequence (job lost, arrest, large debts)"
+    },
+    {
+     "id": "bp1.not_psychotic_disorder",
+     "kind": "exclusion",
+     "text": "The episodes are not better explained by schizoaffective disorder or another psychotic disorder",
+     "removable": false
+    }
+   ]
+  },
+  "D009": {
+   "name": "Bipolar II disorder",
+   "source": "S1 tables 3.8, 3.23",
+   "criteria": [
+    {
+     "id": "bp2.hypomanic_episode",
+     "kind": "symptom",
+     "text": "At least one hypomanic episode",
+     "removable": false
+    },
+    {
+     "id": "hypo.mood_energy",
+     "kind": "symptom",
+     "text": "A distinct period of elevated, expansive or irritable mood WITH increased energy or activity",
+     "removable": false
+    },
+    {
+     "id": "hypo.duration_4d",
+     "kind": "duration",
+     "text": "Any statement of how long the high periods last",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that this period lasted at least 4 consecutive days"
+    },
+    {
+     "id": "hypo.symptoms_3of7",
+     "kind": "symptom",
+     "text": "At least 3 (4 if only irritable) of the seven manic-type symptoms, a noticeable change from usual behaviour",
+     "removable": false
+    },
+    {
+     "id": "hypo.change_observable",
+     "kind": "symptom",
+     "text": "Any statement that other people noticed the change",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that other people noticed the change"
+    },
+    {
+     "id": "hypo.not_severe",
+     "kind": "exclusion",
+     "text": "A statement that the high periods did NOT cause serious trouble (no hospital, no major problems)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the high periods did NOT lead to hospitalisation or to serious trouble"
+    },
+    {
+     "id": "bp2.major_depressive_episode",
+     "kind": "symptom",
+     "text": "At least one major depressive episode",
+     "removable": false
+    },
+    {
+     "id": "bp2.never_manic",
+     "kind": "exclusion",
+     "text": "An explicit statement that the highs have never been severe enough for hospitalisation, psychosis or serious trouble",
+     "removable": false
+    },
+    {
+     "id": "bp2.not_psychotic_disorder",
+     "kind": "exclusion",
+     "text": "Not better explained by a psychotic disorder",
+     "removable": false
+    },
+    {
+     "id": "bp2.distress_impairment",
+     "kind": "impairment",
+     "text": "The depression or the unpredictable mood alternation causes clinically significant distress or impairment",
+     "removable": false
+    }
+   ]
+  },
+  "D010": {
+   "name": "Bipolar I disorder with psychotic features",
+   "source": "S1 tables 3.6, 3.7; S2",
+   "criteria": [
+    {
+     "id": "bp1.manic_episode",
+     "kind": "symptom",
+     "text": "Criteria have been met for at least one manic episode",
+     "removable": false
+    },
+    {
+     "id": "manic.mood_energy",
+     "kind": "symptom",
+     "text": "A distinct period of elevated, expansive or irritable mood WITH increased energy or activity",
+     "removable": false
+    },
+    {
+     "id": "manic.duration_1wk",
+     "kind": "duration",
+     "text": "Any statement of how long the high period lasted, or that it ended in hospital",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that this period lasted at least 1 week (or led to hospitalisation)"
+    },
+    {
+     "id": "manic.symptoms_3of7",
+     "kind": "symptom",
+     "text": "At least 3 (4 if mood is only irritable) of: grandiosity, decreased need for sleep, pressured speech, racing thoughts, distractibility, increased goal-directed activity or agitation, risky activities",
+     "removable": false
+    },
+    {
+     "id": "manic.severity",
+     "kind": "course",
+     "text": "Any statement of a concrete serious consequence of the high period (hospital, job lost, arrest, debts, maxed-out credit card)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the high period led to hospitalisation or to a concrete serious consequence (job lost, arrest, large debts)"
+    },
+    {
+     "id": "bp1.not_psychotic_disorder",
+     "kind": "exclusion",
+     "text": "The episodes are not better explained by schizoaffective disorder or another psychotic disorder",
+     "removable": false
+    },
+    {
+     "id": "pf.present",
+     "kind": "symptom",
+     "text": "Delusions and/or hallucinations are present during the mood episode",
+     "removable": false
+    },
+    {
+     "id": "pf.only_during_mood_episode",
+     "kind": "course",
+     "text": "A statement that the delusions or hallucinations appeared only during the mood episode (not before it, not outside it)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the delusions or hallucinations occur ONLY during the mood episodes and stop when the mood is normal"
+    }
+   ]
+  },
+  "D011": {
+   "name": "Generalized anxiety disorder",
+   "source": "S1 table 3.15",
+   "criteria": [
+    {
+     "id": "gad.worry",
+     "kind": "symptom",
+     "text": "Excessive anxiety and worry about a number of events or activities, more days than not",
+     "removable": false
+    },
+    {
+     "id": "gad.duration_6mo",
+     "kind": "duration",
+     "text": "Any statement of how long the worrying has lasted or when it began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the worry has lasted at least 6 months"
+    },
+    {
+     "id": "gad.uncontrollable",
+     "kind": "symptom",
+     "text": "Any statement that the person cannot control, stop or switch off the worrying",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the person cannot control or switch off the worrying"
+    },
+    {
+     "id": "gad.three_of_six",
+     "kind": "symptom",
+     "text": "At least 3 of: restlessness, easily fatigued, difficulty concentrating, irritability, muscle tension, sleep disturbance",
+     "removable": false
+    },
+    {
+     "id": "gad.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment",
+     "removable": false
+    },
+    {
+     "id": "gad.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    },
+    {
+     "id": "gad.not_other_disorder",
+     "kind": "exclusion",
+     "text": "The worry is not better explained by another disorder (panic attacks, social evaluation, contamination, trauma reminders, weight gain, illness ...)",
+     "removable": false
+    }
+   ]
+  },
+  "D012": {
+   "name": "Specific phobia",
+   "source": "S1 table 3.11",
+   "criteria": [
+    {
+     "id": "sp.specific_object",
+     "kind": "symptom",
+     "text": "Marked fear or anxiety about a SPECIFIC object or situation",
+     "removable": false
+    },
+    {
+     "id": "sp.immediate_fear",
+     "kind": "symptom",
+     "text": "The object or situation almost always provokes immediate fear",
+     "removable": false
+    },
+    {
+     "id": "sp.avoidance",
+     "kind": "symptom",
+     "text": "It is actively avoided or endured with intense fear",
+     "removable": false
+    },
+    {
+     "id": "sp.out_of_proportion",
+     "kind": "symptom",
+     "text": "Any statement that the fear is excessive, irrational or out of proportion to the real danger (the speaker's own judgement or what others say)",
+     "removable": true,
+     "dsm_requirement": "DSM-5 criterion D: the fear or anxiety is out of proportion to the actual danger posed by the specific object or situation and to the sociocultural context. (DSM-IV additionally required that the PERSON recognises the fear as excessive; DSM-5 dropped that, so the entry no longer speaks of what the person 'knows'.)"
+    },
+    {
+     "id": "sp.six_months",
+     "kind": "duration",
+     "text": "Any statement of how long the fear has lasted or when it began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the fear has lasted 6 months or more"
+    },
+    {
+     "id": "sp.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment",
+     "removable": false
+    },
+    {
+     "id": "sp.not_other_disorder",
+     "kind": "exclusion",
+     "text": "Not better explained by another disorder (agoraphobia, obsessions, trauma reminders, separation, social situations)",
+     "removable": false
+    }
+   ]
+  },
+  "D013": {
+   "name": "Major depressive disorder",
+   "source": "S1 table 3.4; S3",
+   "criteria": [
+    {
+     "id": "mde.duration_2wk",
+     "kind": "duration",
+     "text": "Any statement of how long the low mood and the other symptoms have lasted or when they began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the depressive symptoms have been present together for at least 2 weeks"
+    },
+    {
+     "id": "mde.depressed_mood",
+     "kind": "symptom",
+     "text": "Depressed mood most of the day, nearly every day",
+     "removable": false
+    },
+    {
+     "id": "mde.anhedonia",
+     "kind": "symptom",
+     "text": "Markedly diminished interest or pleasure in almost all activities",
+     "removable": false
+    },
+    {
+     "id": "mde.weight_appetite",
+     "kind": "symptom",
+     "text": "Any statement about a change in weight or appetite",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of a significant change in weight or appetite"
+    },
+    {
+     "id": "mde.sleep",
+     "kind": "symptom",
+     "text": "Any statement about sleep (not sleeping, or sleeping far too much)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of insomnia or of sleeping far too much"
+    },
+    {
+     "id": "mde.psychomotor",
+     "kind": "symptom",
+     "text": "Any statement about being visibly slowed down or agitated",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of being visibly slowed down or agitated, noticed by others"
+    },
+    {
+     "id": "mde.fatigue",
+     "kind": "symptom",
+     "text": "Any statement about fatigue or loss of energy",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of fatigue or loss of energy"
+    },
+    {
+     "id": "mde.worthlessness_guilt",
+     "kind": "symptom",
+     "text": "Any statement about feeling worthless or guilty",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of feeling worthless or of excessive guilt"
+    },
+    {
+     "id": "mde.concentration",
+     "kind": "symptom",
+     "text": "Any statement about trouble thinking, concentrating or deciding",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of a diminished ability to think, concentrate or decide"
+    },
+    {
+     "id": "mde.death_suicide",
+     "kind": "symptom",
+     "text": "Any statement about thoughts of death or suicide",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of recurrent thoughts of death or suicide"
+    },
+    {
+     "id": "mde.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment in functioning",
+     "removable": false
+    },
+    {
+     "id": "mdd.never_manic",
+     "kind": "exclusion",
+     "text": "A statement that there has never been a period of unusually high mood and energy",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that there has never been a period of abnormally high mood and energy"
+    },
+    {
+     "id": "mdd.not_psychotic_disorder",
+     "kind": "exclusion",
+     "text": "Not better explained by a schizophrenia-spectrum or other psychotic disorder",
+     "removable": false
+    },
+    {
+     "id": "mdd.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    }
+   ]
+  },
+  "D014": {
+   "name": "Persistent depressive disorder",
+   "source": "S1 table 3.5",
+   "criteria": [
+    {
+     "id": "pdd.depressed_mood",
+     "kind": "symptom",
+     "text": "Depressed mood most of the day, more days than not",
+     "removable": false
+    },
+    {
+     "id": "pdd.duration_2y",
+     "kind": "duration",
+     "text": "Any statement of how long the low mood has lasted or when it began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the low mood has lasted at least 2 years"
+    },
+    {
+     "id": "pdd.two_of_six",
+     "kind": "symptom",
+     "text": "While depressed, at least 2 of: appetite change, sleep change, low energy, low self-esteem, poor concentration or indecision, hopelessness",
+     "removable": false
+    },
+    {
+     "id": "pdd.no_gap_over_2mo",
+     "kind": "course",
+     "text": "A statement that there has been no symptom-free stretch (never more than a short while without it)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that there has never been a symptom-free stretch of more than 2 months"
+    },
+    {
+     "id": "pdd.never_manic",
+     "kind": "exclusion",
+     "text": "A statement that there has never been a period of unusually high mood and energy",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that there has never been a period of abnormally high mood and energy"
+    },
+    {
+     "id": "pdd.not_psychotic_disorder",
+     "kind": "exclusion",
+     "text": "Not better explained by a psychotic disorder",
+     "removable": false
+    },
+    {
+     "id": "pdd.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    },
+    {
+     "id": "pdd.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment",
+     "removable": false
+    }
+   ]
+  },
+  "D015": {
+   "name": "Major depressive disorder with psychotic features",
+   "source": "S1 table 3.4; S2; S3",
+   "criteria": [
+    {
+     "id": "mde.duration_2wk",
+     "kind": "duration",
+     "text": "Any statement of how long the low mood and the other symptoms have lasted or when they began",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the depressive symptoms have been present together for at least 2 weeks"
+    },
+    {
+     "id": "mde.depressed_mood",
+     "kind": "symptom",
+     "text": "Depressed mood most of the day, nearly every day",
+     "removable": false
+    },
+    {
+     "id": "mde.anhedonia",
+     "kind": "symptom",
+     "text": "Markedly diminished interest or pleasure in almost all activities",
+     "removable": false
+    },
+    {
+     "id": "mde.weight_appetite",
+     "kind": "symptom",
+     "text": "Any statement about a change in weight or appetite",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of a significant change in weight or appetite"
+    },
+    {
+     "id": "mde.sleep",
+     "kind": "symptom",
+     "text": "Any statement about sleep (not sleeping, or sleeping far too much)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of insomnia or of sleeping far too much"
+    },
+    {
+     "id": "mde.psychomotor",
+     "kind": "symptom",
+     "text": "Any statement about being visibly slowed down or agitated",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of being visibly slowed down or agitated, noticed by others"
+    },
+    {
+     "id": "mde.fatigue",
+     "kind": "symptom",
+     "text": "Any statement about fatigue or loss of energy",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of fatigue or loss of energy"
+    },
+    {
+     "id": "mde.worthlessness_guilt",
+     "kind": "symptom",
+     "text": "Any statement about feeling worthless or guilty",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of feeling worthless or of excessive guilt"
+    },
+    {
+     "id": "mde.concentration",
+     "kind": "symptom",
+     "text": "Any statement about trouble thinking, concentrating or deciding",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of a diminished ability to think, concentrate or decide"
+    },
+    {
+     "id": "mde.death_suicide",
+     "kind": "symptom",
+     "text": "Any statement about thoughts of death or suicide",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of recurrent thoughts of death or suicide"
+    },
+    {
+     "id": "mde.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment in functioning",
+     "removable": false
+    },
+    {
+     "id": "mdd.never_manic",
+     "kind": "exclusion",
+     "text": "A statement that there has never been a period of unusually high mood and energy",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that there has never been a period of abnormally high mood and energy"
+    },
+    {
+     "id": "mdd.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    },
+    {
+     "id": "pf.present",
+     "kind": "symptom",
+     "text": "Delusions and/or hallucinations are present during the mood episode",
+     "removable": false
+    },
+    {
+     "id": "pf.only_during_mood_episode",
+     "kind": "course",
+     "text": "A statement that the delusions or hallucinations appeared only during the mood episode (not before it, not outside it)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the delusions or hallucinations occur ONLY during the mood episodes and stop when the mood is normal"
+    }
+   ]
+  },
+  "D016": {
+   "name": "Obsessive-compulsive disorder",
+   "source": "S1 table 3.13",
+   "criteria": [
+    {
+     "id": "ocd.obsessions_or_compulsions",
+     "kind": "symptom",
+     "text": "Obsessions (intrusive, unwanted thoughts, urges or images) and/or compulsions (repetitive behaviours or mental acts the person feels driven to perform)",
+     "removable": false
+    },
+    {
+     "id": "ocd.time_or_impairment",
+     "kind": "impairment",
+     "text": "Time-consuming (more than 1 hour a day) or causing clinically significant distress or impairment",
+     "removable": false
+    },
+    {
+     "id": "ocd.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    },
+    {
+     "id": "ocd.not_other_disorder",
+     "kind": "exclusion",
+     "text": "Not better explained by another disorder (generalised worry, appearance preoccupation, hoarding, eating rituals, depressive rumination, delusions ...)",
+     "removable": false
+    },
+    {
+     "id": "ocd.time_consuming",
+     "kind": "duration",
+     "text": "Any statement of how much time the thoughts or rituals take",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of how much time the obsessions or rituals take (more than 1 hour a day)"
+    },
+    {
+     "id": "ocd.tries_to_resist",
+     "kind": "symptom",
+     "text": "Any statement that the person tries to ignore, suppress or resist the thoughts or urges",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the person tries to ignore, suppress or resist the thoughts or urges"
+    },
+    {
+     "id": "ocd.ritual_purpose",
+     "kind": "symptom",
+     "text": "Any statement of what the ritual is meant to prevent or relieve",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of what the ritual is meant to prevent or relieve (a dreaded event, or the distress)"
+    }
+   ]
+  },
+  "D017": {
+   "name": "Body dysmorphic disorder",
+   "source": "S1 table 3.26",
+   "criteria": [
+    {
+     "id": "bdd.preoccupation_defect",
+     "kind": "symptom",
+     "text": "Preoccupation with perceived defects in physical appearance that are not observable or appear slight to others",
+     "removable": false
+    },
+    {
+     "id": "bdd.repetitive_behaviours",
+     "kind": "symptom",
+     "text": "Repetitive behaviours (mirror checking, grooming, reassurance seeking) or mental acts (comparing) in response to the appearance concerns",
+     "removable": false
+    },
+    {
+     "id": "bdd.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment",
+     "removable": false
+    },
+    {
+     "id": "bdd.not_eating_disorder",
+     "kind": "exclusion",
+     "text": "An explicit statement that the concern is NOT about weight or body fat",
+     "removable": true
+    },
+    {
+     "id": "bdd.defect_not_observable",
+     "kind": "symptom",
+     "text": "Any statement that other people do not see the flaw or say it is minor",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that other people cannot see the flaw or consider it slight"
+    }
+   ]
+  },
+  "D018": {
+   "name": "Posttraumatic stress disorder",
+   "source": "S1 table 3.14",
+   "criteria": [
+    {
+     "id": "ptsd.exposure",
+     "kind": "onset",
+     "text": "Exposure to actual or threatened death, serious injury or sexual violence (direct, witnessed, learned about a close person, or repeated work exposure)",
+     "removable": false
+    },
+    {
+     "id": "ptsd.intrusion",
+     "kind": "symptom",
+     "text": "Any statement of re-experiencing the event (intrusive memories, nightmares, flashbacks)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of re-experiencing: intrusive memories, nightmares or flashbacks of the event"
+    },
+    {
+     "id": "ptsd.avoidance",
+     "kind": "symptom",
+     "text": "Any statement of avoiding reminders of the event (places, people, conversations, thoughts)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of avoiding reminders of the event (places, people, conversations, thoughts)"
+    },
+    {
+     "id": "ptsd.negative_cognition_mood",
+     "kind": "symptom",
+     "text": "At least 2 negative alterations in cognition or mood (amnesia, negative beliefs, distorted blame, persistent negative emotion, loss of interest, detachment, inability to feel positive emotion)",
+     "removable": false
+    },
+    {
+     "id": "ptsd.arousal",
+     "kind": "symptom",
+     "text": "At least 2 arousal or reactivity symptoms (irritability, recklessness, hypervigilance, startle, concentration, sleep)",
+     "removable": false
+    },
+    {
+     "id": "ptsd.more_than_1mo",
+     "kind": "duration",
+     "text": "Any statement of how long the symptoms have lasted or how long ago the event happened",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the symptoms have lasted more than 1 month"
+    },
+    {
+     "id": "ptsd.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment",
+     "removable": false
+    },
+    {
+     "id": "ptsd.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance or a medical condition",
+     "removable": false
+    }
+   ]
+  },
+  "D019": {
+   "name": "Acute stress disorder",
+   "source": "S1 table 3.30",
+   "criteria": [
+    {
+     "id": "asd.exposure",
+     "kind": "onset",
+     "text": "Exposure to actual or threatened death, serious injury or sexual violation",
+     "removable": false
+    },
+    {
+     "id": "asd.nine_symptoms",
+     "kind": "symptom",
+     "text": "At least 9 symptoms across intrusion, negative mood, dissociation, avoidance and arousal, beginning or worsening after the event",
+     "removable": false
+    },
+    {
+     "id": "asd.three_days_to_1mo",
+     "kind": "duration",
+     "text": "Any statement of how long ago the event happened or how long the symptoms have lasted",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of how long ago the event happened (between 3 days and 1 month)"
+    },
+    {
+     "id": "asd.distress_impairment",
+     "kind": "impairment",
+     "text": "Clinically significant distress or impairment",
+     "removable": false
+    },
+    {
+     "id": "asd.not_substance",
+     "kind": "exclusion",
+     "text": "Not attributable to a substance, a medical condition or brief psychotic disorder",
+     "removable": false
+    }
+   ]
+  },
+  "D020": {
+   "name": "Adjustment disorder",
+   "source": "S1 table 3.19",
+   "criteria": [
+    {
+     "id": "adj.stressor_within_3mo",
+     "kind": "onset",
+     "text": "Any statement of when the symptoms began relative to the stressful event",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of when the symptoms began relative to the stressor (within 3 months of it)"
+    },
+    {
+     "id": "adj.significant",
+     "kind": "impairment",
+     "text": "Distress out of proportion to the stressor and/or significant impairment in functioning",
+     "removable": false
+    },
+    {
+     "id": "adj.not_another_disorder",
+     "kind": "exclusion",
+     "text": "Does not meet criteria for another mental disorder and is not merely an exacerbation of a pre-existing one",
+     "removable": false
+    },
+    {
+     "id": "adj.not_bereavement",
+     "kind": "exclusion",
+     "text": "Does not represent normal bereavement",
+     "removable": false
+    },
+    {
+     "id": "adj.resolves_within_6mo",
+     "kind": "course",
+     "text": "Symptoms do not persist more than 6 months after the stressor or its consequences have ended",
+     "removable": false
+    }
+   ]
+  },
+  "D021": {
+   "name": "Anorexia nervosa",
+   "source": "S1 table 3.16",
+   "criteria": [
+    {
+     "id": "an.low_weight",
+     "kind": "symptom",
+     "text": "Any statement of the person's low weight (a number, BMI, clothes size, others remarking on thinness)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of low body weight (a weight, BMI, clothes size, or others remarking on thinness)"
+    },
+    {
+     "id": "an.fear_of_weight_gain",
+     "kind": "symptom",
+     "text": "Intense fear of gaining weight or becoming fat, or persistent behaviour that interferes with weight gain, even though underweight",
+     "removable": false
+    },
+    {
+     "id": "an.body_image",
+     "kind": "symptom",
+     "text": "A statement that the person sees themselves as fat or does not take the low weight seriously",
+     "removable": true,
+     "dsm_requirement": "An explicit statement that the person sees themselves as fat or does not regard the low weight as serious"
+    }
+   ]
+  },
+  "D022": {
+   "name": "Bulimia nervosa",
+   "source": "S1 table 3.17",
+   "criteria": [
+    {
+     "id": "bn.binge_eating",
+     "kind": "symptom",
+     "text": "Recurrent binge eating: an objectively large amount of food in a discrete period WITH a sense of loss of control",
+     "removable": false
+    },
+    {
+     "id": "bn.compensatory",
+     "kind": "symptom",
+     "text": "Any statement of making up for the eating (vomiting, laxatives, fasting, over-exercising)",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of compensatory behaviour after eating (vomiting, laxatives, fasting, excessive exercise)"
+    },
+    {
+     "id": "bn.weekly_3mo",
+     "kind": "duration",
+     "text": "Any statement of how often the episodes occur or for how long they have been going on",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of how often the binges and the compensatory behaviour occur and for how long (at least weekly for 3 months)"
+    },
+    {
+     "id": "bn.self_evaluation",
+     "kind": "symptom",
+     "text": "An explicit statement that self-worth depends on body shape or weight",
+     "removable": true
+    },
+    {
+     "id": "bn.not_during_anorexia",
+     "kind": "exclusion",
+     "text": "Not exclusively during episodes of anorexia nervosa",
+     "removable": false
+    }
+   ]
+  },
+  "D023": {
+   "name": "Binge-eating disorder",
+   "source": "S1 table 3.34",
+   "criteria": [
+    {
+     "id": "bed.binge_eating",
+     "kind": "symptom",
+     "text": "Recurrent binge eating: an objectively large amount of food in a discrete period WITH a sense of loss of control",
+     "removable": false
+    },
+    {
+     "id": "bed.three_of_five",
+     "kind": "symptom",
+     "text": "At least 3 of: eating much more rapidly than normal, until uncomfortably full, when not hungry, alone out of embarrassment, feeling disgusted, depressed or very guilty afterwards",
+     "removable": false
+    },
+    {
+     "id": "bed.marked_distress",
+     "kind": "impairment",
+     "text": "Marked distress regarding the binge eating",
+     "removable": false
+    },
+    {
+     "id": "bed.weekly_3mo",
+     "kind": "duration",
+     "text": "Any statement of how often the binges occur or for how long they have been going on",
+     "removable": true,
+     "dsm_requirement": "An explicit statement of how often the binges occur and for how long (at least weekly for 3 months)"
+    },
+    {
+     "id": "bed.no_compensatory",
+     "kind": "exclusion",
+     "text": "An explicit statement that the person does NOT vomit, fast, use laxatives or over-exercise to make up for the binges",
+     "removable": true
+    }
+   ]
+  }
+ }
+}

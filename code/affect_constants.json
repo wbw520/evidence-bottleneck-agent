@@ -1,0 +1,32 @@
+{
+ "source": "computed on the original development accounts",
+ "component_order": [
+  "vader_abs_compound",
+  "emotion_non_neutral_mass",
+  "intensifier_exclamation_rate"
+ ],
+ "component_mean": [
+  0.27229453943784154,
+  0.660150853241538,
+  0.03164335530136745
+ ],
+ "component_sd": [
+  0.07033732292225095,
+  0.10682210099659163,
+  0.016371749622474535
+ ],
+ "nrc_mean": [
+  0.019872389701835608,
+  0.05304933950878758
+ ],
+ "nrc_sd": [
+  0.008346235158170604,
+  0.07603056027485487
+ ],
+ "sd_z_originals": 0.6341034210392424,
+ "sd_z2_originals": 0.7831975969705174,
+ "tercile_cuts_z": [
+  -0.2907631755912091,
+  0.2245040907536828
+ ]
+}

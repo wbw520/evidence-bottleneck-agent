@@ -1,0 +1,8 @@
+# datasets, run outputs and generated results are never committed
+data/
+outputs/
+results/
+__pycache__/
+*.pyc
+.env
+*.key
