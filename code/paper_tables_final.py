@@ -241,7 +241,7 @@ def table_clinician():
     for lab, f in rows:
         L.append(r"\rowcolor{edgroup}\multicolumn{3}{@{}l}{" + lab + r"} \\" if f is None else r"\quad " + lab + " & " + " & ".join(f(R[k]) for k in ("P1", "P2")) + r" \\")
     L.append(r"\rowcolor{edgroup}\multicolumn{3}{@{}l}{Agreement between psychiatrists: $\kappa$ (\%)} \\")
-    for lab, k in (("Note ratings", "A_notes"), ("Criterion marks", "B_criteria"), ("Edit judgements", "C_criterion")):
+    for lab, k in (("Note ratings", "A_notes"), ("Criterion marks", "B_criteria"), ("Edit judgments", "C_criterion")):
         L.append(r"\quad " + lab + r" & \multicolumn{2}{c}{" + f"{d['inter'][k]['kappa']:.2f} ({100 * d['inter'][k]['agreement']:.1f})" + r"} \\")
     L += [r"\bottomrule", r"\end{tabular*}", r"\end{table}"]
     write("clinician", L)
