@@ -7,11 +7,13 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.23655"><img alt="arXiv 2612.23655" src="https://img.shields.io/badge/arXiv-2612.23655-b31b1b.svg"></a>
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2f7d5b.svg">
   <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-1f5aa6.svg">
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.23655">Paper</a> ·
   <a href="#overview">Overview</a> ·
   <a href="#main-findings">Findings</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -332,6 +334,8 @@ and terms.
 @article{sun2026eba,
   title   = {Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision},
   author  = {Sun, Jian and Hu, Min and Zang, Zongjun and Wang, Yu and Chen, Junhao and Yang, Zhiqian and Zhang, En and Wang, Bowen},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2612.23655},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.23655}
 }
 ```
